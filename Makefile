@@ -6,6 +6,7 @@ TARGET = $(BIN_DIR)/program
 SOURCES = $(SRC_DIR)/main.c $(SRC_DIR)/arraylist.c
 HEADERS = $(SRC_DIR)/arraylist.h
 all: $(TARGET)
+
 $(TARGET): $(SOURCES) $(HEADERS)
 	mkdir -p $(BIN_DIR)
 	$(CC) $(CFLAGS) $(SOURCES) -o $(TARGET)
