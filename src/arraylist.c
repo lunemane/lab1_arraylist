@@ -139,4 +139,3 @@ size_t arraylist_size(ArrayList *list) {
     }
     return list->size;
 }
-
